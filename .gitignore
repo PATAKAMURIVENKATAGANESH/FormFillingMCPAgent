@@ -1,0 +1,118 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Runtime directories
+downloads/
+screenshots/
+temp/
+
+# Configuration files (sensitive)
+.env
+*.env
+.env.example
+config.json
+claude_desktop_config.json
+
+# Documentation and plans (exclude as requested)
+*_PLAN.md
+*_STATUS.md
+*_INTEGRATION.md
+CLAUDE_INTEGRATION.md
+PROJECT_STATUS.md
+DOCUMENT_UPLOAD_PLAN.md
+QUICK_SETUP.md
+
+# Specific files to exclude
+TRUE_AGENT_COMMUNICATION.py
+claude_desktop_mcp_config.json
+demo.py
+
+# Node modules (if any)
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Lock files
+uv.lock
+poetry.lock
+Pipfile.lock
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Chrome/Playwright
+playwright/
+.playwright/
+
+# Local shell scripts
+start_*.sh
